@@ -1,0 +1,62 @@
+/* The full workflow stays visible while each component expands beside it. */
+#method{background:var(--paper)}
+.round .ev-story{grid-template-columns:155px 1fr;min-height:104px;height:auto}
+.round .tour-body{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);gap:0;align-items:stretch}
+.tour-stage{position:relative;z-index:2;min-width:0;display:flex;flex-direction:column;padding:22px 24px 14px;background:var(--paper-light);border-left:1px solid var(--line);isolation:isolate;overflow:visible}
+.tour-stage:after{content:"";position:absolute;bottom:0;left:0;height:3px;width:var(--component-progress,0%);background:var(--bright)}
+.tour-stage-head{display:flex;justify-content:space-between;gap:10px;font-size:12px;font-weight:600;color:var(--muted)}
+#tour-position{color:var(--navy);font-variant-numeric:tabular-nums}
+.tour-visual{height:224px;display:flex;align-items:center;justify-content:center;margin:16px 0 20px}
+.tour-art{position:relative;display:flex;align-items:center;justify-content:center;width:100%;height:100%;transform-origin:0 0;z-index:3;will-change:transform,opacity}
+.tour-art>svg{width:100%;height:100%;max-width:400px;overflow:visible;color:var(--accent)}
+.tour-art>.ev-film{height:100%;width:auto;max-width:100%;aspect-ratio:16/9}
+.tour-art>.ev-attempts{width:100%;max-width:440px}
+.tour-art>.py-mini{width:100%;max-width:470px;height:auto;display:block;padding-bottom:10px;font-size:13px;box-shadow:0 12px 28px var(--method-shadow)}
+.tour-art .py-file{min-height:30px}
+.tour-art .py-line{padding-block:2px}
+.tour-copy{min-height:150px}
+.tour-copy h3{font-size:clamp(22px,2vw,29px);line-height:1.18;font-weight:650;letter-spacing:-.035em;margin:0 0 12px;color:var(--ink)}
+.tour-copy p{font-size:15px;line-height:1.65;color:var(--muted);max-width:58ch;margin:0}
+.tour-navigation{display:flex;justify-content:space-between;gap:12px;margin-top:auto;padding-top:15px}
+.tour-navigation button{font-size:14px;font-weight:550;min-height:40px;padding:6px 10px;border:1px solid var(--line);background:var(--paper-light);border-radius:5px;color:var(--navy)}
+.tour-navigation button:hover{background:var(--blue-tint);border-color:var(--navy)}
+.tour-map{position:relative;min-width:0;display:flex;flex-direction:column;justify-content:center;padding:12px 10px;background:var(--paper-light)}
+.tour-map .round-band{padding:12px 5px}
+.tour-map .round-band-title{gap:6px;margin-bottom:10px}
+.tour-map .round-band-title h3{font-size:14px;font-weight:600;line-height:1.4}
+.tour-map .round-band-title span{font-size:11px;padding:3px 4px}
+.tour-map .round-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;--art-height:60px}
+.tour-map .round-flow li{display:block;min-width:0}
+.tour-map .round-step{display:flex;flex-direction:column;align-items:center;gap:7px;width:100%;height:100%;padding:10px 4px;border:1px solid var(--line);text-align:center;border-radius:7px;background-image:none!important}
+.tour-map .round-step .round-art{height:60px;min-height:60px;width:100%;display:flex;align-items:center;justify-content:center}
+.tour-map .round-art>svg{height:100%;width:100%}
+.tour-map .round-text strong{font-size:12px;font-weight:550;letter-spacing:-.015em;line-height:1.4}
+.tour-map .round-text b{font-size:10px;width:16px;height:16px;margin-right:3px}
+.tour-map .round-text>span{display:none}
+.tour-map .round-step::after,.tour-map .round-flow li::after{display:none!important}
+.tour-map .round-flow li{position:relative}
+.tour-map .round-flow li:not(:last-child)::after{content:"→";display:block!important;position:absolute;left:calc(100% - 2px);top:37px;bottom:auto;width:10px;height:auto;background:none;clip-path:none;color:var(--muted);font-size:12px;z-index:1;line-height:1}
+.tour-map .ev-link{display:none}
+.tour-map .round-update{border-top:1px solid var(--line);margin-top:10px}
+.tour-map .round-step:not(.ev-hot){opacity:.68}
+.tour-map .round-step.ev-hot{box-shadow:0 0 0 2px var(--method-blue-glow);background:var(--blue-tint);border-color:var(--sky)}
+.tour-map .round-update .round-step.ev-hot{background:var(--green-tint);border-color:var(--lime);box-shadow:0 0 0 2px var(--method-green-glow)}
+.tour-map .py-mini{font-size:6px;border-radius:3px;max-width:100%}
+.tour-map .py-file{padding:0 3px;gap:3px}
+.tour-map .py-file i{width:3px;height:3px}
+.tour-map .py-time{display:none}
+.tour-map .py-number{flex-basis:2.3em;padding-right:.5em}
+.tour-map .round-stop{margin:10px 5px 0;padding:14px 10px;border-radius:6px;gap:10px}
+.tour-map .round-stop strong{font-size:14px}
+.tour-map .round-stop p{font-size:13px;line-height:1.5}
+.tour-code-details{border-top:1px solid var(--line);padding:0 22px}
+.tour-code-details>summary{font-size:15px;cursor:pointer;font-weight:550;padding:16px 0;color:var(--navy)}
+.tour-code-details .py-inspector{margin-bottom:20px;border:1px solid var(--line);border-radius:6px}
+.tour-code-details[hidden],.tour-map [hidden]{display:none!important}
+.tour-art.ev-hot :is(.ev-ring,.ev-new){animation:none}
+.round:not(.ev-running) .tour-art *{animation-play-state:paused!important}
+@media(max-width:1100px){.round .tour-body{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.tour-stage{padding:20px 16px 14px}.tour-map{padding-inline:6px}.tour-map .round-text strong{font-size:11px}.tour-copy{min-height:170px}.round-bar{gap:10px}.ev-select button{padding:9px 8px}}
+@media(max-width:760px){.round .ev-story{grid-template-columns:1fr;gap:8px;min-height:155px}.ev-stamp{flex-direction:row;align-items:center;gap:12px}.round .tour-body{grid-template-columns:1fr}.tour-stage{border-left:0;border-bottom:1px solid var(--line);padding:18px 18px 12px;overflow:hidden}.tour-visual{height:195px;margin:14px 0}.tour-copy{min-height:130px}.tour-copy h3{font-size:23px}.tour-copy p{font-size:14px}.tour-navigation{padding-top:10px}.tour-map{padding:12px}.tour-map .round-text strong{font-size:12px}.tour-map .round-art{filter:none!important}.tour-map .round-band{padding:10px 0}.tour-map .round-band-title h3{font-size:14px}.round-bar{display:flex;flex-wrap:wrap;justify-content:space-between}.round-bar strong{flex-basis:100%}.ev-controls{margin-left:auto}.round .ev-select button{font-size:12px;padding:8px 6px}.tour-art>.py-mini{font-size:11px}.tour-code-details{padding-inline:12px}.tour-map .ev-take i{margin:3px 0;height:2px}}
+@media(prefers-reduced-motion:reduce){.tour-art{will-change:auto}.tour-art *{animation:none!important}}
+
+@media(max-width:760px){.tour-stage{order:0}.tour-map{order:1}}

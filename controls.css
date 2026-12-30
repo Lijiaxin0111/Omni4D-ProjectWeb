@@ -1,0 +1,34 @@
+/* Shared selection controls, including the expanded menu. */
+.choice-native[hidden]{display:none!important}
+.choice-field{display:inline-flex;align-items:center;gap:10px;max-width:100%;min-width:0;vertical-align:middle}
+.choice-field[hidden]{display:none}
+.choice-field>label{margin:0;white-space:nowrap;color:var(--muted);cursor:pointer}
+.choice-control{display:inline-block;position:relative;vertical-align:middle;min-width:0;max-width:100%;font-size:13px;line-height:1.5;text-align:left}
+.choice-control.is-open{z-index:80}
+.choice-control .choice-trigger{display:flex;align-items:center;justify-content:space-between;gap:22px;width:100%;min-height:40px;padding:9px 12px;border:1px solid #c5d5d9;border-radius:2px;background:#fcfbf8;color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:border-color .2s,background .2s,box-shadow .2s}
+.choice-trigger>span{min-width:0;white-space:nowrap}
+.choice-control .choice-trigger:after{content:'';display:block;flex-shrink:0;width:6px;height:6px;margin-top:-3px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg);color:#6f8a92;transition:transform .2s,color .2s}
+.choice-control .choice-trigger:hover{border-color:#81c5dd;background:#f6fbfc;box-shadow:0 0 0 3px #16aef408}
+.choice-control.is-open .choice-trigger{border-color:#79b7ce;background:#f4fafc;box-shadow:0 0 0 3px #16aef40c}
+.choice-control.is-open .choice-trigger:after{transform:rotate(225deg);margin-top:3px;color:#1599cc}
+.choice-control .choice-trigger:focus-visible{outline:2px solid #16aef480;outline-offset:3px}
+.choice-control .choice-trigger:disabled{opacity:.5;cursor:default}
+.choice-control .choice-menu{position:absolute;top:calc(100% + 7px);right:0;z-index:90;min-width:100%;width:max-content;max-width:calc(100vw - 32px);margin:0;padding:5px;list-style:none;border:1px solid #c7dce2;border-radius:3px;background:#fcfbf8f5;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 8px 24px #29495314;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#bed9e0 transparent}
+.choice-control .choice-menu[hidden]{display:none}
+.choice-control.opens-up .choice-menu{top:auto;bottom:calc(100% + 7px)}
+.choice-menu [role=option]{position:relative;display:block;min-height:38px;padding:9px 30px 9px 12px;border-radius:1px;color:#536a74;font-size:13px;font-weight:450;line-height:1.5;white-space:nowrap;cursor:pointer;transition:background .15s,color .15s,box-shadow .15s}
+.choice-menu [role=option][aria-selected=true]{color:#126d91;background:#e8f4f8;font-weight:600}
+.choice-menu [role=option][aria-selected=true]:after{content:'';position:absolute;right:12px;top:50%;width:4px;height:8px;border-right:1.5px solid #1599cc;border-bottom:1.5px solid #1599cc;transform:translateY(-65%) rotate(40deg)}
+.choice-menu [role=option].is-active{background:#e3f2f7;color:#126d91;box-shadow:inset 2px 0 #16aef4}
+.choice-menu [role=option][aria-disabled=true]{opacity:.45;cursor:default}
+#result-quantity-control{min-width:174px}
+#baseline-select-control{min-width:145px}
+#scatter-method-control{min-width:177px}
+#scatter-y-control{min-width:134px}
+#evaluation-metric-control{min-width:132px}
+#viewer-speed-control{min-width:70px}
+.viewer-transport #viewer-speed-control .choice-trigger{min-height:34px;padding:6px 10px;gap:13px}
+.distribution-controls .choice-control{margin:0}
+.result-controls>label,.distribution-controls label,.evaluation-heading label{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+@media(max-width:760px){.choice-control,.choice-menu [role=option]{font-size:12px}.choice-control .choice-trigger{min-height:38px;padding:8px 10px;gap:15px}.choice-menu [role=option]{padding:9px 28px 9px 10px}#result-quantity-control{min-width:160px}#baseline-select-control{min-width:132px}#scatter-method-control{min-width:165px}#scatter-y-control{min-width:126px}#evaluation-metric-control{min-width:124px}.choice-control .choice-menu{max-width:calc(100vw - 40px)}}
+@media(prefers-reduced-motion:reduce){.choice-control .choice-trigger,.choice-control .choice-trigger:after,.choice-menu [role=option]{transition:none}}

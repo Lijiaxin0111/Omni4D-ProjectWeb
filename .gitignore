@@ -1,0 +1,10 @@
+.DS_Store
+._*
+*.zip
+*.pdf
+*.csv
+.env*
+reference.mp4
+cases.html
+evaluation-data.js
+source-notes.md

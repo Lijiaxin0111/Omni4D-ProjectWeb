@@ -1,0 +1,11 @@
+/* Outlined wordmark: the artwork has no runtime font dependency. */
+.wordmark{display:inline-flex;align-items:center;flex-shrink:0;line-height:1}
+.wordmark .wordmark-logo{display:block;width:184px;height:auto;max-width:none}
+@media(max-width:760px){.wordmark .wordmark-logo{width:162px}}
+/* The method and history diagrams inherit the project page palette. */
+#method,#rounds{
+ --method-green-ink:color-mix(in srgb,var(--lime) 45%,var(--ink));
+ --method-shadow:color-mix(in srgb,var(--ink) 5%,transparent);
+ --method-blue-glow:color-mix(in srgb,var(--sky) 12%,transparent);
+ --method-green-glow:color-mix(in srgb,var(--lime) 14%,transparent);
+}
