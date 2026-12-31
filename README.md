@@ -15,7 +15,7 @@ The site runs directly from `index.html` with relative asset paths. No build com
 - **GitHub Pages:** When ready to publish, go to **Settings → Pages → Deploy from a branch** and select `main` and `/(root)`. Keep `.nojekyll` in the root. Check the site visibility before enabling Pages: a private repository does not necessarily mean a private website.
 - **Other static hosts:** Use the repository root as the publish directory. Exclude `.git/` and local files if uploading manually. Serve MP4 files with HTTP byte-range support (`206 Partial Content`) so the player can seek to key moments.
 
-After deployment, check the two hero videos, seek to a key moment in the gallery, and test the external links while signed out. The arXiv button is intentionally disabled until the paper URL is available.
+After deployment, check the two hero videos, seek to a key moment in the gallery, and test the external links while signed out. The arXiv and Dataset buttons are disabled until the paper and Hugging Face dataset URLs are available.
 
 ## Reading the results
 

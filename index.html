@@ -42,19 +42,23 @@
 <div class="hero-copy">
 <h1 id="hero-title">From Glimpses<br/>to <em>Worlds</em></h1>
 <p class="hero-subtitle">Online Evolving Agentic 4D Visual Intelligence for Complex Object Interaction</p>
-<div class="paper-resources" role="group" aria-label="Paper and repositories">
+<div class="paper-resources" role="group" aria-label="Paper, repositories, and dataset">
 <button type="button" disabled>
 <svg aria-hidden="true" class="hero-button-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8Z"></path><path d="M14 3v5h5M9 12h6M9 16h6"></path></svg>
-<span class="hero-button-text">arXiv Paper<small>Coming soon</small></span>
+<span class="hero-button-text">arXiv Paper<small>Coming Soon</small></span>
 </button>
 <a href="https://github.com/heyuting395-design/Omni4D" target="_blank" rel="noopener noreferrer">
 <svg aria-hidden="true" class="hero-button-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"></ellipse><path d="M4 5v14a8 3 0 0 0 16 0V5M4 12a8 3 0 0 0 16 0"></path></svg>
 <span class="hero-button-text">Benchmark<small>GitHub <span aria-hidden="true">↗</span></small></span>
 </a>
-<a href="https://github.com/LuChuhan/Omni4D" target="_blank" rel="noopener noreferrer">
+<a href="https://github.com/Lijiaxin0111/EAGER4D" target="_blank" rel="noopener noreferrer">
 <svg aria-hidden="true" class="hero-button-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"></path></svg>
 <span class="hero-button-text">EAGER4D<small>GitHub <span aria-hidden="true">↗</span></small></span>
 </a>
+<button type="button" disabled title="Dataset on Hugging Face · Coming Soon">
+<svg aria-hidden="true" class="hero-button-icon" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"></path></svg>
+<span class="hero-button-text">Dataset<small>Coming Soon</small></span>
+</button>
 </div>
 <div class="hero-actions">
 <a class="primary-link" href="#scenes"><svg aria-hidden="true" class="hero-button-icon" fill="none" focusable="false" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="m10 9 5 3-5 3Z"></path></svg><span class="hero-button-text">Qualitative results</span><span aria-hidden="true">↗</span></a>
@@ -98,7 +102,7 @@
 <div>
 <h2 id="abstract-title">Abstract</h2></div></div>
 <div class="abstract-layout">
-<div class="abstract-copy"><p>Agentic systems have demonstrated promising evolving capabilities in code generation and mathematical reasoning, yet their ability to improve perceptual understanding remains largely unexplored. We study agentic 4D online evolution of visual capabilities through 4D object interaction reconstruction from sparse monocular observations. This task requires an agent to infer a globally consistent 4D object interaction scene and recover high-frequency dynamics from incomplete visual evidence. It poses challenges for evolving: fast motion, complex state changes, fine spatial details may be missing from the observations, making reconstruction errors difficult to verify and attribute.</p><p>We introduce <strong>Omni4D-Evolve</strong>, a benchmark for evaluating verifiable, attributable, and transferable 4D visual capabilities online evolution. It comprises 62 monocular web-sourced sequences with rich annotations for 4D perceptual understanding. Omni4D-Evolve provides a testbed for studying how agents can improve from sparse local observations toward global 4D understanding.</p><p>We propose <strong>EAGER4D</strong>, a framework for <strong>E</strong>volving <strong>A</strong>gents via <strong>G</strong>raph-structured <strong>E</strong>xperience for 4D <strong>R</strong>econstruction. EAGER4D organizes past reconstruction experience into a Hierarchical Experience Graph, <strong>HEG</strong>. Compared with agents using existing general-purpose harness evolution frameworks, EAGER4D enables more stable online evolution of 4D visual capabilities in complex object interactions.</p></div>
+<div class="abstract-copy"><p>Agentic systems have demonstrated promising capabilities for evolution in code generation and mathematical reasoning, yet their ability to improve perceptual understanding remains largely unexplored. We study the online evolution of agents' 4D visual capabilities through the reconstruction of 4D object interactions from sparse monocular observations. This task requires an agent to infer a globally consistent 4D object interaction scene and recover high-frequency dynamics from incomplete visual evidence. This poses challenges for online evolution: fast motion, complex state changes, and fine spatial details may be missing from the observations, making reconstruction errors difficult to verify and attribute.</p><p>We introduce <strong>Omni4D-Evolve</strong>, a benchmark for evaluating the verifiable, attributable, and transferable online evolution of 4D visual capabilities. It comprises 62 monocular web-sourced sequences with rich annotations for 4D perceptual understanding. Omni4D-Evolve provides a testbed for studying how agents can improve from sparse local observations toward global 4D understanding.</p><p>We propose <strong>EAGER4D</strong>, a framework for <strong>E</strong>volving <strong>A</strong>gents via <strong>G</strong>raph-structured <strong>E</strong>xperience for 4D <strong>R</strong>econstruction. EAGER4D organizes past reconstruction experience into a Hierarchical Experience Graph (<strong>HEG</strong>). Compared with agents using existing general-purpose harness evolution frameworks, EAGER4D enables more stable online evolution of 4D visual capabilities in complex object interactions.</p></div>
 <div class="abstract-art">
 <div aria-hidden="true" class="glass-composition">
 <div class="glass-forms"><i class="glass-orb one"></i><i class="glass-orb two"></i><i class="glass-orb three"></i><i class="glass-racket"></i></div>
@@ -295,7 +299,7 @@
 <div><strong>157</strong><span>object categories</span></div>
 <div><strong>6</strong><span>object state categories</span></div>
 <div><strong>14</strong><span>state transitions</span></div>
-<div><strong>453</strong><span>human-reviewed questions</span></div></div><p class="benchmark-copy">The scenes cover four key challenges: rapid temporal changes, fine spatial details, interaction-state transitions and multi-object interaction. We provide three types of annotations for the high-frequency interaction data: semantic annotations, spatial annotations, and dynamic annotations. These describe the object state, spatial structure, and temporal evolution of object interactions, respectively.</p><p class="benchmark-copy">We use SAM3 and manual refinement to produce frame-aligned dynamic masks. VLA-generated event questions undergo human review and are annotated with yes/no answers and temporal evidence. There are 453 retained questions across nine types.</p>
+<div><strong>299</strong><span>retained questions</span></div></div><p class="benchmark-copy">The scenes cover four key challenges: rapid temporal changes, fine spatial details, interaction-state transitions and multi-object interaction. We provide three types of annotations for the high-frequency interaction data: semantic annotations, spatial annotations, and dynamic annotations. These describe the object state, spatial structure, and temporal evolution of object interactions, respectively.</p><p class="benchmark-copy">We use SAM3 and manual refinement to produce frame-aligned dynamic masks. VLA-generated event questions undergo human review and are annotated with yes/no answers and temporal evidence. There are 299 retained questions across nine types.</p>
 <div class="protocol-layout">
 <div>
 <h3>Evaluation Protocol</h3><p>We divide the benchmark into 22 interaction scenes for online evolution and 40 scenes for testing. We evaluate checkpoints A0, A7, A15, and A22 on the same test set. Each harness remains fixed during testing, and all checkpoints receive the same reconstruction budget. During evaluation, the agent reads the frozen checkpoint and uses within-task feedback to refine candidates.</p></div>
