@@ -46,6 +46,8 @@ main,.hero-copy,.abstract-copy,.contributions>article,.research-context>article,
 .site-header .header-link span{margin-left:0;font-size:1.25rem}
 .site-footer{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:1rem 1.5rem;align-items:center}
 .site-footer>.wordmark{justify-self:start}
+.site-footer>.acknowledgment{grid-column:1/-1;text-align:center;font-size:.8125rem;line-height:1.6;color:var(--muted)}
+.site-footer>.acknowledgment a{color:var(--navy);text-decoration:underline;text-underline-offset:.15em}
 .site-footer>p{justify-self:center;margin:0;text-align:center}
 .site-footer>div{display:flex;flex-wrap:wrap;justify-self:end;max-width:100%;gap:.75rem;margin-left:0}
 .site-footer>div>a{display:inline-flex;align-items:center;justify-content:center;min-height:2.875rem;padding:.625rem .875rem;border:1px solid #c5d5d9;border-radius:2px;background:var(--paper-light);font-size:clamp(.9375rem,1.1vw,1rem);font-weight:500;line-height:1.5;transition:background .18s,border-color .18s,box-shadow .18s}
